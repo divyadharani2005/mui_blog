@@ -1,25 +1,33 @@
-import logo from './logo.svg';
+import { Button, Container } from '@mui/material';
+import SendIcon from '@mui/icons-material/Send';
+import DeleteIcon from '@mui/icons-material/Delete';
 import './App.css';
+import Header from './components/Header';
+import Post1 from './components/Post1';
+
+import Formbootstrap from './components/Form_bootstrap';
+import Formmui from './components/Formmui';
+import PrimarySearchAppBar from './components/Appbar';
+import MediaCard from './components/Card1';
+import RecipeReviewCard1 from './components/Card2';
+
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    // <Container>
+    //  <Header />
+    //  <Post1 />
+    //  </Container>
+    // <Formbootstrap />
+    // <Formmui />
+    <>
+    <PrimarySearchAppBar />
+    <MediaCard />
+    <RecipeReviewCard1 />
+    </>
+   
   );
 }
 
 export default App;
+   
